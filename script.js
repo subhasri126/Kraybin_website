@@ -25,6 +25,8 @@ const handlePageTransition = () => {
     });
 };
 
+handlePageTransition();
+
 // ===== NAVIGATION MENU TOGGLE =====
 const hamburger = document.getElementById('hamburger');
 const navMenu = document.getElementById('navMenu');
@@ -569,26 +571,6 @@ if ('IntersectionObserver' in window) {
         imageObserver.observe(img);
     });
 }
-
-// ===== SMOOTH PAGE TRANSITIONS =====
-const handlePageTransition = () => {
-    document.querySelectorAll('a:not([target="_blank"])').forEach(link => {
-        const href = link.getAttribute('href');
-        if (href && href.endsWith('.html')) {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                document.body.style.opacity = '0';
-                document.body.style.transition = 'opacity 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)';
-                
-                setTimeout(() => {
-                    window.location.href = href;
-                }, 500);
-            });
-        }
-    });
-};
-
-handlePageTransition();
 
 // ===== ACCESSIBILITY IMPROVEMENTS =====
 document.querySelectorAll('button').forEach(button => {
