@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support - Kraybin Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="bg-element element-1"></div>
+        <div class="bg-element element-2"></div>
+        <div class="bg-element element-3"></div>
+        <div class="bg-element element-4"></div>
+        <div class="bg-element element-5"></div>
+        
+        <!-- Floating Tech Icons -->
+        <div class="tech-icon icon-1">&lt;/&gt;</div>
+        <div class="tech-icon icon-2">{}</div>
+        <div class="tech-icon icon-3">AI</div>
+        <div class="tech-icon icon-4">☕</div>
+        <div class="tech-icon icon-5">&lt;HTML&gt;</div>
+        <div class="tech-icon icon-6">⚛️</div>
+        <div class="tech-icon icon-7">💻</div>
+        <div class="tech-icon icon-8">🔧</div>
+        <div class="tech-icon icon-9">λ</div>
+        <div class="tech-icon icon-10">🚀</div>
+        <div class="tech-icon icon-11">CSS</div>
+        <div class="tech-icon icon-12">JS</div>
+        <div class="tech-icon icon-13">⚙️</div>
+        <div class="tech-icon icon-14">📱</div>
+        <div class="tech-icon icon-15">Git</div>
+        <div class="tech-icon icon-16">🔐</div>
+        <div class="tech-icon icon-17">API</div>
+        <div class="tech-icon icon-18">🌐</div>
+        <div class="tech-icon icon-19">[]</div>
+        <div class="tech-icon icon-20">()</div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Kraybin<span class="logo-accent">Academy</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="courses.html" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="help.html" class="nav-link active">Help & Support</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1 class="page-title">Help & Support</h1>
+        <p class="page-subtitle">Find answers and get the support you need</p>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="0">
+                        <span>How do I register for a course?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Registering for a course is simple! Navigate to the Courses page, find the course you're interested in, 
+                            click "Register Now", fill out your details, and submit the form. You'll receive a confirmation email 
+                            within 24 hours with all the course materials and next steps.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="1">
+                        <span>What is the refund policy?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            We offer a 14-day money-back guarantee if you're not satisfied with the course. 
+                            Simply contact our support team with your course enrollment details, and we'll process 
+                            your refund within 5-7 business days.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="2">
+                        <span>Do you offer certificates after course completion?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Yes! Upon successful completion of any course, you'll receive a verified certificate 
+                            from Kraybin Academy. These certificates are recognized by leading tech companies and can be 
+                            added to your LinkedIn profile.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="3">
+                        <span>What are the prerequisites for the courses?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Most courses start from beginner level. Git & GitHub requires basic computer knowledge. 
+                            Full Stack Web Development and Java recommend some programming experience. 
+                            AI Agents is our advanced course. Check individual course descriptions for specific prerequisites.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="4">
+                        <span>How long do I have access to the course materials?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            You'll have lifetime access to all course materials, including video lectures, 
+                            code samples, and resources. This allows you to learn at your own pace and revisit 
+                            content whenever needed.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="5">
+                        <span>Is there any job placement assistance?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Yes! We provide job placement assistance for our students. Our career services team helps with 
+                            resume building, interview preparation, and connects you with hiring partners. 
+                            Over 95% of our graduates secure jobs within 6 months.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 7 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="6">
+                        <span>What if I need technical support during a course?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Our support team is available 24/7 to help you with technical issues. You can reach out via email, 
+                            live chat, or our Discord community. We typically respond within 2 hours during business hours 
+                            and within 4 hours for urgent issues.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 8 -->
+                <div class="faq-item">
+                    <button class="faq-question" data-index="7">
+                        <span>Can I switch courses or upgrade to a different one?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer" style="display: none;">
+                        <p>
+                            Absolutely! You can upgrade or switch to a different course within 14 days of enrollment. 
+                            If there's a price difference, you'll either receive a refund or be charged the additional amount. 
+                            Contact support to process the change.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Details Section -->
+    <section class="support-details">
+        <div class="support-container">
+            <h2 class="section-title">Need More Help?</h2>
+            
+            <div class="support-grid">
+                <div class="support-card">
+                    <div class="support-icon">💬</div>
+                    <h3>Live Chat</h3>
+                    <p>Chat with our support team in real-time</p>
+                    <p class="support-time">Available 24/7</p>
+                </div>
+                <div class="support-card">
+                    <div class="support-icon">📧</div>
+                    <h3>Email Support</h3>
+                    <p>support@kraybinacademy.com</p>
+                    <p class="support-time">Response within 2 hours</p>
+                </div>
+                <div class="support-card">
+                    <div class="support-icon">👥</div>
+                    <h3>Community</h3>
+                    <p>Join our Discord community of learners</p>
+                    <p class="support-time">Peer support available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Query Submission Section -->
+    <section class="query-section">
+        <div class="query-container">
+            <h2 class="section-title">Submit Your Query</h2>
+            <p class="section-subtitle">Can't find the answer? Let us know what you need help with</p>
+            
+            <form class="query-form" id="queryForm">
+                <div class="form-group">
+                    <label for="queryName">Full Name</label>
+                    <input 
+                        type="text" 
+                        id="queryName" 
+                        name="queryName" 
+                        placeholder="Your name"
+                        required
+                    >
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="queryEmail">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="queryEmail" 
+                        name="queryEmail" 
+                        placeholder="your.email@example.com"
+                        required
+                    >
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="queryType">Query Type</label>
+                    <select id="queryType" name="queryType" required>
+                        <option value="">-- Select a category --</option>
+                        <option value="technical">Technical Issue</option>
+                        <option value="billing">Billing Question</option>
+                        <option value="registration">Registration Help</option>
+                        <option value="course">Course Content</option>
+                        <option value="job-placement">Job Placement</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="queryMessage">Your Query</label>
+                    <textarea 
+                        id="queryMessage" 
+                        name="queryMessage" 
+                        placeholder="Please describe your issue or question in detail..."
+                        rows="6"
+                        required
+                    ></textarea>
+                    <span class="error-message"></span>
+                </div>
+
+                <button type="submit" class="submit-btn glow-button">Submit Query</button>
+            </form>
+            <div class="success-message" id="querySuccess">
+                <p>✓ Query submitted successfully! We'll review and get back to you within 24 hours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Kraybin Academy</h4>
+                <p>Empowering learners with world-class education in technology</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="help.html">Help & Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                    <li><a href="https://stackoverflow.com" target="_blank">Stack Overflow</a></li>
+                    <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">LinkedIn</a>
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Discord</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Kraybin Academy. All rights reserved. | Crafted with precision for future innovators.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Kraybin Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="bg-element element-1"></div>
+        <div class="bg-element element-2"></div>
+        <div class="bg-element element-3"></div>
+        <div class="bg-element element-4"></div>
+        <div class="bg-element element-5"></div>
+        <!-- Floating Tech Icons -->
+        <div class="tech-icon icon-1">&lt;/&gt;</div>
+        <div class="tech-icon icon-2">{}</div>
+        <div class="tech-icon icon-3">AI</div>
+        <div class="tech-icon icon-4">☕</div>
+        <div class="tech-icon icon-5">&lt;HTML&gt;</div>
+        <div class="tech-icon icon-6">⚛️</div>
+        <div class="tech-icon icon-7">💻</div>
+        <div class="tech-icon icon-8">🔧</div>
+        <div class="tech-icon icon-9">λ</div>
+        <div class="tech-icon icon-10">🚀</div>
+        <div class="tech-icon icon-11">CSS</div>
+        <div class="tech-icon icon-12">JS</div>
+        <div class="tech-icon icon-13">⚙️</div>
+        <div class="tech-icon icon-14">📱</div>
+        <div class="tech-icon icon-15">Git</div>
+        <div class="tech-icon icon-16">🔐</div>
+        <div class="tech-icon icon-17">API</div>
+        <div class="tech-icon icon-18">🌐</div>
+        <div class="tech-icon icon-19">[]</div>
+        <div class="tech-icon icon-20">()</div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Kraybin<span class="logo-accent">Academy</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="courses.html" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item"><a href="help.html" class="nav-link">Help & Support</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="register-page">
+        <section class="register-hero">
+            <h1 id="courseTitle">Register</h1>
+            <p id="courseSub" class="course-sub">Complete the form to enroll.</p>
+        </section>
+
+        <section class="register-form-section">
+            <div class="register-container">
+                <form class="registration-form" id="registrationForm">
+                    <div class="form-group">
+                        <label for="fullName">Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Id</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Contact Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="course">Course</label>
+                        <input type="text" id="course" name="course" readonly class="readonly-input">
+                    </div>
+                    <div class="form-group">
+                        <label for="duration">Duration</label>
+                        <input type="text" id="duration" name="duration" readonly class="readonly-input">
+                    </div>
+                    <div class="course-cta-wrap">
+                        <a class="back-link" href="courses.html">Back to Courses</a>
+                        <button type="submit" class="submit-btn glow-button">Enroll me</button>
+                    </div>
+                </form>
+                <div class="success-message" id="successMessage"><p>✓ Registration successful! We'll contact you soon with course details.</p></div>
+                <!-- Full screen colorful registration dialog -->
+                <div id="registrationDialog" class="registration-dialog" aria-hidden="true">
+                    <div class="registration-dialog-card">
+                        <div class="dialog-check">✓</div>
+                        <h2 id="dialogTitle">Registration Complete</h2>
+                        <p id="dialogMessage">Thank you! Your enrollment is confirmed.</p>
+                        <p class="dialog-course" id="dialogCourse"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Kraybin Academy</h4>
+                <p>Empowering learners with world-class education in technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Prefill course and duration from URL query
+        (function() {
+            const params = new URLSearchParams(window.location.search);
+            const course = params.get('course');
+            const durations = {
+                'AI Agents': '12 Weeks',
+                'Full Stack Web Development': '10 Weeks',
+                'Git & GitHub': '4 Weeks',
+                'Java Programming': '14 Weeks'
+            };
+            if (course) {
+                const decoded = decodeURIComponent(course);
+                document.getElementById('courseTitle').textContent = decoded;
+                const sub = document.getElementById('courseSub');
+                if (sub) sub.textContent = 'Enroll in ' + decoded + ' now.';
+                const courseInput = document.getElementById('course');
+                if (courseInput) courseInput.value = decoded;
+                const durInput = document.getElementById('duration');
+                if (durInput && durations[decoded]) durInput.value = durations[decoded];
+            }
+        })();
+    </script>
+</body>
+</html>
